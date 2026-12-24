@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [3280-convert-date-to-binary](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3280-convert-date-to-binary) |
 ## String
 |  |
@@ -26,4 +27,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->

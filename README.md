@@ -16,10 +16,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3467-transform-array-by-parity](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3467-transform-array-by-parity) |
+| [3842-toggle-light-bulbs](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [3467-transform-array-by-parity](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3467-transform-array-by-parity) |
+| [3842-toggle-light-bulbs](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -40,4 +42,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->

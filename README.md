@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
+| [0367-valid-perfect-square](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0367-valid-perfect-square) |
 | [0672-bulb-switcher-ii](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [3099-harshad-number](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3099-harshad-number) |
@@ -54,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3894-traffic-signal-color) |
+## Binary Search
+|  |
+| ------- |
+| [0367-valid-perfect-square](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0367-valid-perfect-square) |
 <!---LeetCode Topics End-->

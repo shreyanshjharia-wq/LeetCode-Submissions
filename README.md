@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0041-first-missing-positive) |
 | [3467-transform-array-by-parity](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3467-transform-array-by-parity) |
 | [3842-toggle-light-bulbs](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0041-first-missing-positive) |
 | [3842-toggle-light-bulbs](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |

@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3099-harshad-number](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3099-harshad-number) |
 | [3280-convert-date-to-binary](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3280-convert-date-to-binary) |
 | [3894-traffic-signal-color](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3894-traffic-signal-color) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## String
 |  |
 | ------- |
@@ -62,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0367-valid-perfect-square](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0367-valid-perfect-square) |
+## Greedy
+|  |
+| ------- |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/4000-largest-integer-with-given-digit-sum) |
 <!---LeetCode Topics End-->

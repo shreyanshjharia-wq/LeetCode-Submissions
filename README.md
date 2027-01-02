@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3280-convert-date-to-binary](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3280-convert-date-to-binary) |
 | [3894-traffic-signal-color](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3894-traffic-signal-color) |
 ## Array
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/0041-first-missing-positive) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/shreyanshjharia-wq/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
